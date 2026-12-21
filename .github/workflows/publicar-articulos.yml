@@ -31,7 +31,7 @@ jobs:
         run: |
           HOY=$(TZ=Atlantic/Canary date +%F)
           echo "hoy=$HOY" >> "$GITHUB_OUTPUT"
-          if grep -l "^date: $HOY" _actualidad/*.html 2>/dev/null; then
+          if grep -l "^date: $HOY" _actualidad/*.md _actualidad/*.html 2>/dev/null; then
             echo "publicar=true" >> "$GITHUB_OUTPUT"
           else
             echo "No hay artículos con fecha $HOY."
