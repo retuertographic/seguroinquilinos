@@ -2,12 +2,11 @@
 # Misma estética y maquetación que la web matriz (retuertoyasociados.com); solo cambian la portada y el blog.
 # Todo lo demás (menú, pie, botones) enlaza a la web matriz, definida en «matriz».
 #
-# Dirección mientras no haya dominio propio (GitHub Pages del repositorio):
-url: "https://retuertographic.github.io"
-baseurl: "/seguroinquilinos"
-# Con dominio propio: crear el archivo CNAME con el dominio y cambiar a
-#   url: "https://<dominio>"
-#   baseurl: ""
+# Dominio propio (con el archivo CNAME). Para volver a la dirección de GitHub:
+#   url: "https://retuertographic.github.io"
+#   baseurl: "/seguroinquilinos"
+url: "https://seguroinquilinos.com"
+baseurl: ""
 
 # Web matriz: destino de todos los enlaces del menú, del pie y de los botones que no son de esta web.
 matriz: "https://retuertoyasociados.com"

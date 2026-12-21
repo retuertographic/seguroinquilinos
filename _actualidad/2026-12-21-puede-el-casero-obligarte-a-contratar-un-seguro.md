@@ -1,11 +1,11 @@
 ---
 title: "¿Puede el casero obligarte a contratar un seguro? | Retuerto y Asociados"
 description: "Cláusulas de seguro en el contrato de alquiler: qué suelen pedir los propietarios, qué conviene revisar y cómo cumplirlas sin pagar de más."
-date: 2026-12-21
+date: 2026-12-21 01:20:00
 permalink: /blog/puede-el-casero-obligarte-a-contratar-un-seguro/
-imagen: "seguro-impago-alquiler"
-imagen_alt: "Propietaria entregando las llaves del piso a sus nuevos inquilinos"
-posicion: "40% 50%"
+imagen: "inq-casero-obliga"
+imagen_alt: "Firma del contrato de alquiler sobre la encimera"
+posicion: "50% 60%"
 titulo: "¿Puede el casero obligarte a contratar un seguro?"
 ---
 Cada vez es más habitual encontrar en el contrato de alquiler una cláusula del tipo «el arrendatario se obliga a suscribir un seguro de responsabilidad civil y de contenido durante toda la vigencia del contrato». ¿Es normal? ¿Qué tienes que contratar exactamente? Vamos por partes.

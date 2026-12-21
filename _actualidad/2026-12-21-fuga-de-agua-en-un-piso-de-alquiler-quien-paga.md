@@ -1,11 +1,11 @@
 ---
 title: "Fuga de agua en un piso de alquiler: quién paga | Retuerto y Asociados"
 description: "Si en tu piso de alquiler hay una fuga que moja al vecino, ¿paga el casero, la comunidad o tu seguro? Depende del origen. Te lo explicamos con ejemplos."
-date: 2026-12-21
+date: 2026-12-21 01:10:00
 permalink: /blog/fuga-de-agua-en-un-piso-de-alquiler-quien-paga/
-imagen: "blog-g-alq-rc-vecino"
-imagen_alt: "Techo con manchas de humedad por una fuga del piso de arriba"
-posicion: "50% 50%"
+imagen: "inq-fuga-agua"
+imagen_alt: "Fontanero reparando una fuga bajo el fregadero"
+posicion: "60% 40%"
 titulo: "Fuga de agua en un piso de alquiler: quién paga"
 ---
 Llega el vecino de abajo y te dice que tiene una mancha en el techo del baño. O vuelves de viaje y el suelo de la cocina está encharcado. En un piso de alquiler, la primera pregunta es siempre la misma: **¿quién paga esto?** La respuesta depende sobre todo de **dónde se originó el agua** y de **qué seguros hay en juego**.

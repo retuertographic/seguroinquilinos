@@ -1,11 +1,11 @@
 ---
 title: "Cuánto cuesta un seguro para inquilinos y de qué depende | Retuerto y Asociados"
 description: "El precio del seguro para inquilinos depende del contenido que declares, la responsabilidad civil, la zona y la vivienda. Te explicamos cada factor y cómo ajustarlo."
-date: 2026-12-21
+date: 2026-12-21 01:40:00
 permalink: /blog/cuanto-cuesta-un-seguro-para-inquilinos/
-imagen: "blog-a-revisar-polizas"
-imagen_alt: "Pareja revisando documentos y presupuestos en la mesa de la cocina"
-posicion: "60% 50%"
+imagen: "inq-cuanto-cuesta"
+imagen_alt: "Joven revisando su presupuesto mensual en casa"
+posicion: "50% 25%"
 titulo: "Cuánto cuesta un seguro para inquilinos y de qué depende"
 ---
 Es la pregunta que más nos hacen. La respuesta corta es que **suele ser de los seguros de hogar más asequibles**, porque no aseguras el edificio, solo tus cosas y tu responsabilidad. La respuesta larga es que el precio depende de varios factores que conviene conocer para no pagar de más ni quedarte corto.

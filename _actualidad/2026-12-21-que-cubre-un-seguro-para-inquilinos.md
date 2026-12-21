@@ -1,11 +1,11 @@
 ---
 title: "Qué cubre un seguro para inquilinos | Retuerto y Asociados"
 description: "Contenido, responsabilidad civil, daños por agua, robo, asistencia y defensa jurídica: qué incluye un seguro para inquilinos y qué queda fuera."
-date: 2026-12-21
+date: 2026-12-21 01:50:00
 permalink: /blog/que-cubre-un-seguro-para-inquilinos/
-imagen: "seguro-inquilinos"
-imagen_alt: "Pareja colocando cajas de la mudanza en su piso de alquiler"
-posicion: "55% 50%"
+imagen: "inq-que-cubre"
+imagen_alt: "Pareja desembalando sus pertenencias en su nuevo piso de alquiler"
+posicion: "50% 40%"
 titulo: "Qué cubre un seguro para inquilinos (y qué no)"
 ---
 Cuando alquilas una vivienda, lo normal es que el propietario tenga su propio seguro. Pero ese seguro protege **su** casa: las paredes, los suelos, las instalaciones fijas y, según la póliza, su responsabilidad como dueño. Lo que tú has llevado al piso y los daños que tú puedas causar a otros suelen quedar fuera. Para cubrir ese hueco existe el **seguro para inquilinos**.
