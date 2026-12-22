@@ -29,7 +29,8 @@ misma estética, distribución y maquetación (mismo `assets/styles.css`, `site.
   ---
   ```
 - Los artículos con fecha futura no se publican hasta su día (`future: false`): la tarea diaria
-  `.github/workflows/publicar-articulos.yml` reconstruye la web cuando toca. La portada («Lo último en nuestro Blog»),
+  `.github/workflows/publicar-articulos.yml` reconstruye la web cuando toca (busca la fecha de hoy en el
+  campo `date` de cualquier archivo de `_actualidad/`). La portada («Lo último en nuestro Blog»),
   el blog, el sitemap, `llms.txt` y el feed RSS se actualizan solos.
 - Para enlazar a otro artículo: `{% include enlace.html a="slug" t="texto" %}` (si aún no está publicado, queda como texto).
 - La categoría por defecto es «Seguro para inquilinos» y la plantilla es `_layouts/articulo.html` (cabecera con foto,
